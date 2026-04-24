@@ -22,3 +22,12 @@ function modulo(a, b) {
     }
   console.log('10 % 3 =', modulo(10, 3));
   console.log('15 % 4 =', modulo(15, 4));
+
+function racineCarree(n) {
+    if (n < 0) {
+        throw new Error('Impossible : racine carrée d un nombre négatif !');
+    }
+    return Math.sqrt(n);
+}
+console.log('√16 =', racineCarree(16));
+console.log('√2 ≈', racineCarree(2));
